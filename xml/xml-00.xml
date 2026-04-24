@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding = "UFT-8"?>
+<!DOCTYPE direccion SYSTEM "xml-00.dtd">
+<direccion>
+    <nombrecompleto>
+        <nombre>Cesar</nombre>
+        <apellidos>Solano</apellidos>    
+    </nombrecompleto>
+    <correo>ssssolanocc@uv.mx</correo>
+    <telefono>2284752845</telefono>
+    <cumple>
+        <dia>31</dia>
+        <mes>12</mes>
+        <anio>2006</anio>
+    </cumple>
+</direccion> 

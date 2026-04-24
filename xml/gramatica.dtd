@@ -1,0 +1,10 @@
+<?mxl version="1.0" encoding="UTF-8"?>
+<!ELEMENT facturas (factura)>
+<!ELEMENT factura (folio, empresa, total)>
+<!ELEMENT folio (#PCDATA)>
+<!ELEMENT empresa (nombre, razon_social)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT razon_social (#PCDATA)>
+<!ELEMENT total (subtotal, iva)>
+<!ELEMENT subtotal (#PCDATA)>
+<!ELEMENT iva (#PCDATA)>

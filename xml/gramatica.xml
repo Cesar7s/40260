@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding = "UFT-8"?>
+<!DOCTYPE factura SYSTEM "facturas.dtd">
+<facturas>
+    <factura>
+        <folio>123</folio>
+        <empresa>
+            <nombre>Entregas del norte</nombre>
+            <razon_social>S.A. de C.V.</razon_social>
+        </empresa>
+        <total>
+            <subtotal>550</subtotal>
+            <iva>88</iva>
+        </total>
+    </factura>
+</facturas>
+
