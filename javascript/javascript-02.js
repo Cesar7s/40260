@@ -1,0 +1,44 @@
+let resultado = document.getElementById("resultado");
+let botones = document.getElementsByTagName("button");
+for (const key in botones) {
+    if (Object.prototype.hasOwnProperty.call(botones, key)) {
+        const boton = botones[key];
+        if(boton.className != "operadores")
+            boton.addEventListener("click", pintar)
+        else
+            boton.addEventListener("click", pintar2)
+        boton.addEventListener("click", pintar);
+        console.log(boton);
+    }
+}
+
+function pintar(e) {
+    console.log(e.target.innerText);
+    resultado.value += e.target.innerText;
+}
+
+let operadores = document.getElementsByClassName("operadores")
+for (const key in operadores) {
+    if (Object.prototype.hasOwnProperty.call(botones, key)) {
+        const boton = botones[key];
+        boton.addEventListener("click", pintar);
+        console.log(boton);
+    }
+}
+
+function pintar2(){
+    console.log(e.target.innerText)
+
+}
+
+let prm1
+let prm2
+function suma (){
+    prm1 = resultado.value
+    resultado.value = ""
+}
+
+function igual(){
+    prm2 = resultado.value
+    resultado.value= parseInt(prm1) + parseInt(prm2)
+}
