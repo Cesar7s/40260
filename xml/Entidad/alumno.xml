@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<alumnos xsi:noNamespaceSchemaLocation="schema.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <alumno>
+    <nombre>Eren</nombre>
+    <nacimiento>1992-07-26</nacimiento>
+  </alumno>
+  <alumno>
+    <nacimiento>1992-07-26</nacimiento>
+    <nombre>Mikasa</nombre>
+  </alumno>
+</alumnos>
+
